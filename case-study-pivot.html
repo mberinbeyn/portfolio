@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pivot Tables — Maxim Berinbeyn</title>
+
+  <!-- Google Fonts: Inter (variable) + Lora -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lora:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet" />
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="case-styles.css" />
+  <style>
+    body { padding-top: 0; }
+  </style>
+
+</head>
+<body>
+
+  <!-- ─── Site Header ──────────────────────────────────────────── -->
+  <header class="site-header site-header--minimal" data-no-scroll>
+    <div class="site-header__inner">
+      <a href="index.html" class="site-header__back" aria-label="Back to all projects">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M12 19L5 12L12 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M19 12H5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </a>
+    </div>
+  </header>
+
+  <!-- ─── Case Study Hero ─────────────────────────────────────── -->
+  <section class="cs-hero cs-hero--branded">
+
+    <div class="cs-hero__waves" aria-hidden="true">
+      <div class="cs-hero__waves-layer">
+        <div class="cs-hero__wave cs-hero__wave--upper"></div>
+        <div class="cs-hero__wave cs-hero__wave--lower"></div>
+      </div>
+    </div>
+
+    <div class="cs-hero__fade" aria-hidden="true"></div>
+
+    <div class="cs-hero__inner">
+
+      <div class="cs-hero__icons">
+        <img src="img/Case_Hero/logo-yandex.svg" alt="Yandex" width="64" height="64" class="cs-hero__icon" />
+        <img src="img/Case_Hero/logo-sheets.png" alt="Yandex Sheets" width="64" height="64" class="cs-hero__icon cs-hero__icon--second" />
+      </div>
+
+      <h1 class="cs-hero__heading">Designing Pivot Tables<br> for&nbsp;Yandex Sheets</h1>
+
+      <div class="cs-hero__tags">
+        <span class="case-tag">Product Discovery</span>
+        <span class="case-tag">Benchmarking</span>
+        <span class="case-tag">User Interview</span>
+        <span class="case-tag">UX/UI</span>
+        <span class="case-tag">Concept Design</span>
+        <span class="case-tag">Ownership</span>
+      </div>
+
+      <div class="cs-hero__cover--glass">
+        <div class="cs-hero__cover-screen cs-placeholder">Hero cover — the pivot table builder in&nbsp;context</div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ─── Case Study Content ───────────────────────────────────── -->
+  <main class="cs-page">
+
+    <!-- ─── Overview ─────────────────────────────────────────── -->
+    <section class="cs-block">
+      <h2 class="cs-block__heading">Overview</h2>
+      <p class="cs-body">Pivot tables serve a&nbsp;narrow but demanding audience: analysts, accountants and&nbsp;managers who work with large volumes of&nbsp;data on&nbsp;a&nbsp;regular basis. Many of&nbsp;them have spent years in&nbsp;Excel, and&nbsp;over that time their working patterns have set. When they move to&nbsp;our editor, what matters is&nbsp;that they can keep working with their own files the&nbsp;way they always have — without having to&nbsp;relearn the&nbsp;tool.</p>
+
+      <h3 class="cs-block__subheading">Goals &amp; Objectives</h3>
+      <p class="cs-body">The&nbsp;design task had two sides, and&nbsp;they pull against each other. A&nbsp;tool that is&nbsp;obvious to&nbsp;a&nbsp;newcomer is&nbsp;rarely the&nbsp;tool an&nbsp;expert wants, and&nbsp;the&nbsp;expert is&nbsp;the&nbsp;one already carrying files across.</p>
+      <div class="cs-takeaways-card">
+        <h3 class="cs-toc__title">What we&nbsp;set out to&nbsp;do</h3>
+        <ul class="cs-list">
+          <li class="cs-list-item"><span class="cs-list-icon">✦</span>Preserve the&nbsp;interaction model experienced users already know, so&nbsp;moving between editors stays seamless</li>
+          <li class="cs-list-item"><span class="cs-list-icon">✦</span>Make that same model legible to&nbsp;someone building a&nbsp;pivot table for&nbsp;the&nbsp;first time</li>
+          <li class="cs-list-item"><span class="cs-list-icon">✦</span>Keep the&nbsp;feature consistent with patterns our editor already uses elsewhere</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ─── Benchmarking ─────────────────────────────────────── -->
+    <section class="cs-block">
+      <h2 class="cs-block__heading">A&nbsp;model that hasn't moved in&nbsp;30&nbsp;years</h2>
+      <p class="cs-body">Looking at&nbsp;the&nbsp;main players on&nbsp;the&nbsp;market — Excel, Р7 and&nbsp;Google — they all converge on&nbsp;a&nbsp;single model: the&nbsp;table is&nbsp;assembled by&nbsp;dragging fields into designated zones. That model has not changed in&nbsp;three decades.</p>
+      <p class="cs-body">This cuts both ways. For&nbsp;a&nbsp;new user it&nbsp;is&nbsp;a&nbsp;problem — nothing about the&nbsp;layout explains itself. For&nbsp;a&nbsp;professional it&nbsp;is&nbsp;precisely the&nbsp;interaction they expect, and&nbsp;departing from&nbsp;it&nbsp;would cost them more than it&nbsp;gained. So&nbsp;the&nbsp;model stayed, and&nbsp;the&nbsp;work went into everything around it.</p>
+      <div class="cs-block__images">
+        <div class="cs-image-entry">
+          <div class="cs-image cs-placeholder">Competitor comparison — the&nbsp;field-and-zones model in&nbsp;Excel, Р7 and&nbsp;Google Sheets</div>
+          <p class="cs-image__caption">The&nbsp;same four zones, the&nbsp;same drag gesture, three different products.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── Case Study Structure ─────────────────────────────── -->
+    <section class="cs-block">
+      <h2 class="cs-block__heading">Case Study Structure</h2>
+      <p class="cs-body">Three problems came out of&nbsp;the&nbsp;research, and&nbsp;each one is&nbsp;covered below: how the&nbsp;drag gesture is&nbsp;understood, where the&nbsp;range gets chosen, and&nbsp;when the&nbsp;input is&nbsp;checked.</p>
+      <div class="cs-toc cs-toc--3col">
+
+        <div class="cs-toc__card">
+          <div class="cs-toc__top">
+            <span class="cs-toc__title">Making the&nbsp;drag gesture legible</span>
+            <span class="cs-toc__number">#1</span>
+          </div>
+          <p class="cs-toc__desc">Tested two visual hints in&nbsp;a&nbsp;prototype. One raised correct answers by&nbsp;5%, the&nbsp;other went unnoticed and&nbsp;was dropped.</p>
+        </div>
+
+        <div class="cs-toc__card">
+          <div class="cs-toc__top">
+            <span class="cs-toc__title">A&nbsp;sidebar instead of&nbsp;a&nbsp;popover</span>
+            <span class="cs-toc__number">#2</span>
+          </div>
+          <p class="cs-toc__desc">Every competitor covers the&nbsp;data with the&nbsp;window used to&nbsp;select it. We&nbsp;moved the&nbsp;control out of&nbsp;the&nbsp;way.</p>
+        </div>
+
+        <div class="cs-toc__card">
+          <div class="cs-toc__top">
+            <span class="cs-toc__title">Validation at&nbsp;selection time</span>
+            <span class="cs-toc__number">#3</span>
+          </div>
+          <p class="cs-toc__desc">Errors used to&nbsp;surface only after confirming. Checking on&nbsp;release tells the&nbsp;user sooner.</p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ─── Problem 1 ────────────────────────────────────────── -->
+    <section class="cs-block">
+      <h2 class="cs-block__heading">Making the&nbsp;drag gesture legible</h2>
+      <p class="cs-body">One of&nbsp;the&nbsp;first things newcomers run into is&nbsp;the&nbsp;drag mechanic itself. They do&nbsp;not know which zone a&nbsp;field belongs in, or&nbsp;where the&nbsp;data will end up&nbsp;once it&nbsp;lands there. Rather than assume what would help, we&nbsp;decided to&nbsp;test whether visual hints make the&nbsp;process clearer.</p>
+      <p class="cs-body">I&nbsp;built a&nbsp;prototype of&nbsp;the&nbsp;editor with two solutions in&nbsp;it: highlighting the&nbsp;drop zones while a&nbsp;field is&nbsp;being dragged, and&nbsp;labelling each field with its data type.</p>
+
+      <div class="cs-block__images">
+        <div class="cs-image-entry">
+          <div class="cs-image cs-placeholder">Prototype — zone highlighting during a&nbsp;drag</div>
+          <p class="cs-image__caption">Zones light up&nbsp;as&nbsp;soon as&nbsp;a&nbsp;field is&nbsp;picked up, so&nbsp;the&nbsp;available targets are visible before the&nbsp;drop.</p>
+        </div>
+        <div class="cs-image-entry">
+          <div class="cs-image cs-placeholder">Prototype — data-type labels next to&nbsp;field names</div>
+          <p class="cs-image__caption">The&nbsp;second hint: each field carries its type, intended to&nbsp;suggest where it&nbsp;makes sense to&nbsp;put&nbsp;it.</p>
+        </div>
+      </div>
+
+      <div class="cs-block__row">
+        <p class="cs-body">During interviews, part of&nbsp;the&nbsp;participants noticed the&nbsp;highlighting on&nbsp;their own. A&nbsp;follow-up test in&nbsp;Pathway confirmed the&nbsp;effect: with highlighting, correct answers went up&nbsp;by&nbsp;5%.</p>
+        <div class="cs-metric-card cs-metric-card--borderless">
+          <p class="cs-block__heading">+5%</p>
+          <p class="cs-metric-card__label">correct answers with zone highlighting, measured in&nbsp;Pathway</p>
+        </div>
+      </div>
+
+      <div class="cs-takeaways-card">
+        <h3 class="cs-toc__title">What the&nbsp;test settled</h3>
+        <ul class="cs-list">
+          <li class="cs-list-item"><span class="cs-list-icon">✦</span>Zone highlighting worked — noticed unprompted in&nbsp;interviews, confirmed quantitatively, and&nbsp;taken into scope</li>
+          <li class="cs-list-item"><span class="cs-list-icon">✦</span>Data-type labels did&nbsp;not — no&nbsp;participant paid attention to&nbsp;them while working on&nbsp;the&nbsp;task, so&nbsp;we&nbsp;dropped&nbsp;them</li>
+          <li class="cs-list-item"><span class="cs-list-icon">✦</span>Two hints aimed at&nbsp;the&nbsp;same confusion, and&nbsp;only the&nbsp;one tied to&nbsp;the&nbsp;gesture in&nbsp;progress registered at&nbsp;all</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ─── Problem 2 ────────────────────────────────────────── -->
+    <section class="cs-block">
+      <h2 class="cs-block__heading">A&nbsp;sidebar instead of&nbsp;a&nbsp;popover</h2>
+      <p class="cs-body">The&nbsp;competitor analysis surfaced a&nbsp;second problem. Most editors put range selection in&nbsp;a&nbsp;popover. It&nbsp;does focus attention on&nbsp;the&nbsp;setting, but it&nbsp;sits on&nbsp;top of&nbsp;the&nbsp;sheet and&nbsp;covers the&nbsp;very data being selected. To&nbsp;adjust the&nbsp;range, the&nbsp;user first has to&nbsp;drag the&nbsp;window out of&nbsp;the&nbsp;way.</p>
+      <p class="cs-body">So&nbsp;we&nbsp;looked at&nbsp;a&nbsp;different option: a&nbsp;side panel. It&nbsp;gives quick access to&nbsp;the&nbsp;data source and&nbsp;leaves the&nbsp;sheet visible, so&nbsp;the&nbsp;range can be&nbsp;changed on&nbsp;the&nbsp;spot.</p>
+      <p class="cs-body">There was a&nbsp;second argument for&nbsp;it. The&nbsp;sidebar pattern is&nbsp;already used in&nbsp;our editor — in&nbsp;charts and&nbsp;conditional formatting — so&nbsp;choosing it&nbsp;here keeps the&nbsp;interface consistent rather than introducing one more way to&nbsp;do&nbsp;the&nbsp;same thing.</p>
+
+      <div class="cs-block__images">
+        <div class="cs-image-pair">
+          <div class="cs-image-entry">
+            <div class="cs-image cs-image--square cs-placeholder">Competitors — popover covering the&nbsp;sheet</div>
+            <p class="cs-image__caption">The&nbsp;popover focuses on&nbsp;the&nbsp;setting, at&nbsp;the&nbsp;cost of&nbsp;hiding the&nbsp;data behind&nbsp;it.</p>
+          </div>
+          <div class="cs-image-entry">
+            <div class="cs-image cs-image--square cs-placeholder">Our solution — sidebar with the&nbsp;sheet visible</div>
+            <p class="cs-image__caption">The&nbsp;panel keeps the&nbsp;source in&nbsp;view, so&nbsp;the&nbsp;range stays editable without moving anything.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── Problem 3 ────────────────────────────────────────── -->
+    <section class="cs-block">
+      <h2 class="cs-block__heading">Validation at&nbsp;selection time</h2>
+      <p class="cs-body">The&nbsp;third problem is&nbsp;about when the&nbsp;input gets checked. In&nbsp;Excel, Р7, WPS and&nbsp;others, validation runs only after the&nbsp;user confirms. In&nbsp;practice that means selecting a&nbsp;range, pressing Apply, getting an&nbsp;error dialog, and&nbsp;starting the&nbsp;selection over.</p>
+      <p class="cs-body">We&nbsp;moved the&nbsp;check to&nbsp;the&nbsp;moment the&nbsp;selection finishes — it&nbsp;runs as&nbsp;soon as&nbsp;the&nbsp;range is&nbsp;released. The&nbsp;user finds out about the&nbsp;problem earlier and&nbsp;spends less time undoing work that was never going to&nbsp;be&nbsp;accepted.</p>
+
+      <div class="cs-block__images">
+        <div class="cs-image-entry">
+          <div class="cs-image cs-placeholder">Before and after — error on&nbsp;confirm vs.&nbsp;error on&nbsp;release</div>
+          <p class="cs-image__caption">The&nbsp;same invalid range, reported one step earlier in&nbsp;the&nbsp;flow.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── Learnings ────────────────────────────────────────── -->
+    <section class="cs-block">
+      <h2 class="cs-block__heading">Learnings</h2>
+      <p class="cs-body">The&nbsp;most useful constraint on&nbsp;this project was accepting that the&nbsp;30-year-old model was not the&nbsp;thing to&nbsp;fix. Once the&nbsp;core gesture was off&nbsp;the&nbsp;table, the&nbsp;real questions turned out to&nbsp;be&nbsp;smaller and&nbsp;more answerable: what the&nbsp;interface says during the&nbsp;drag, where the&nbsp;controls sit, and&nbsp;when it&nbsp;tells you something is&nbsp;wrong.</p>
+      <p class="cs-body">The&nbsp;two hints are the&nbsp;clearest example of&nbsp;why this needed testing rather than judgement. Both were reasonable on&nbsp;paper and&nbsp;aimed at&nbsp;the&nbsp;same confusion, yet only the&nbsp;one attached to&nbsp;the&nbsp;gesture in&nbsp;progress was noticed at&nbsp;all. The&nbsp;other was invisible in&nbsp;practice, and&nbsp;no&nbsp;amount of&nbsp;reasoning would have told us&nbsp;that.</p>
+    </section>
+
+  </main>
+
+  <!-- ─── Footer ───────────────────────────────────────────────── -->
+  <footer class="footer">
+    <p class="footer-text">© Copyright 2026 · Maxim Berinbeyn</p>
+  </footer>
+
+  <!-- ─── Bottom Island ───────────────────────────────────────── -->
+  <div class="bottom-island" id="js-bottom-island">
+    <div class="bottom-island__inner">
+      <a href="https://www.linkedin.com/in/mberinbeyn/" class="cta-float" target="_blank" rel="noopener noreferrer">
+        <img src="img/Main/me.jpg" alt="Maxim Berinbeyn" class="cta-float-avatar" />
+        <div class="cta-float-text">
+          <span class="cta-float-title">Get in touch</span>
+          <span class="cta-float-subtitle">Connect on LinkedIn</span>
+        </div>
+        <svg class="cta-float-arrow" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M7 17L17 7M17 7H9M17 7V15" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </a>
+    </div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/medium-zoom/1.0.6/medium-zoom.min.js"></script>
+  <script src="case-script.js"></script>
+</body>
+</html>

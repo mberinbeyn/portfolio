@@ -1,10 +1,3 @@
-(function () {
-  var stored = localStorage.getItem('theme');
-  var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
-  var isDark = stored ? stored === 'dark' : prefersDark;
-  document.documentElement.classList.toggle('dark', isDark);
-})();
-
 document.querySelectorAll('.js-year').forEach(function (el) {
   el.textContent = new Date().getFullYear();
 });
@@ -19,20 +12,6 @@ document.addEventListener('keydown', function (e) {
     e.preventDefault();
     document.getElementById('gridOverlay').classList.toggle('visible');
   }
-});
-
-function updateThemeTooltip() {
-  var isDark = document.documentElement.classList.contains('dark');
-  document.querySelectorAll('.theme-toggle').forEach(function (btn) {
-    btn.setAttribute('data-tooltip', isDark ? 'Light mode' : 'Dark mode');
-  });
-}
-updateThemeTooltip();
-
-document.querySelector('.theme-toggle').addEventListener('click', function () {
-  var isDark = document.documentElement.classList.toggle('dark');
-  localStorage.setItem('theme', isDark ? 'dark' : 'light');
-  updateThemeTooltip();
 });
 
 var ndaModalOverlay = document.getElementById('ndaModalOverlay');

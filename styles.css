@@ -9,42 +9,6 @@
   --color-white:    #FFFFFF;
 }
 
-/* Color tokens — dark theme */
-@media (prefers-color-scheme: dark) {
-  :root {
-    --color-accent:   #8DA5F5;
-    --color-darkest:  #FFFFFF;
-    --color-dark:     #C5C5C5;
-    --color-medium:   #9E9E9E;
-    --color-light:    #3D3D3D;
-    --color-lightest: #1E1E1E;
-    --color-white:    #0A0A0A;
-  }
-}
-
-/* Dark mode card overrides */
-@media (prefers-color-scheme: dark) {
-  .project-card {
-    box-shadow: 0 1px 1px rgba(0, 0, 0, 0.12), 0 8px 20px rgba(0, 0, 0, 0.18);
-    border-color: var(--color-lightest);
-  }
-}
-html.dark .project-card {
-  box-shadow: 0 1px 1px rgba(0, 0, 0, 0.12), 0 8px 20px rgba(0, 0, 0, 0.18);
-  border-color: var(--color-lightest);
-}
-
-/* Dark mode via class */
-html.dark {
-  --color-accent:   #8DA5F5;
-  --color-darkest:  #FFFFFF;
-  --color-dark:     #C5C5C5;
-  --color-medium:   #9E9E9E;
-  --color-light:    #3D3D3D;
-  --color-lightest: #1E1E1E;
-  --color-white:    #0A0A0A;
-}
-
 @font-face {
   font-family: 'PT Root UI VF';
   font-style: normal;
@@ -184,7 +148,6 @@ html, body, * {
     grid-template-columns: 1fr;
   }
 
-
 }
 
 /* Grid overlay */
@@ -231,31 +194,6 @@ html, body, * {
   .grid-overlay-col:nth-child(4) {
     border-right: 1px solid rgba(255, 0, 0, 0.3);
   }
-}
-@media (max-width: 960px) and (prefers-color-scheme: dark) {
-  .grid-overlay-col:nth-child(4) {
-    border-right-color: rgba(255, 255, 255, 0.3);
-  }
-}
-@media (max-width: 960px) {
-  html.dark .grid-overlay-col:nth-child(4) {
-    border-right-color: rgba(255, 255, 255, 0.3);
-  }
-}
-
-@media (prefers-color-scheme: dark) {
-  .grid-overlay-col {
-    border-left-color: rgba(255, 255, 255, 0.3);
-  }
-  .grid-overlay-col:last-child {
-    border-right-color: rgba(255, 255, 255, 0.3);
-  }
-}
-html.dark .grid-overlay-col {
-  border-left-color: rgba(255, 255, 255, 0.3);
-}
-html.dark .grid-overlay-col:last-child {
-  border-right-color: rgba(255, 255, 255, 0.3);
 }
 
 /* Header */
@@ -343,10 +281,6 @@ html.dark .grid-overlay-col:last-child {
   width: 20px;
   height: 20px;
 }
-.theme-icon-sun { display: none; }
-html.dark .theme-icon-moon { display: none; }
-html.dark .theme-icon-sun { display: block; }
-
 
 /* Teammates block */
 .teammates {
@@ -496,29 +430,10 @@ html.dark .theme-icon-sun { display: block; }
   flex-direction: row;
   gap: 0;
   height: 640px;
-  background-image: url('img/cover_sheets_light.png');
-  background-size: cover;
-  background-position: center;
-}
-.project-card.featured ~ .project-card.featured {
-  background-image: none;
   background: linear-gradient(135deg, #dfe3fb 0%, #b7daff 100%);
 }
-@media (prefers-color-scheme: dark) {
-  .project-card.featured {
-    background-image: url('img/cover_sheets_dark.png');
-  }
-  .project-card.featured ~ .project-card.featured {
-    background-image: none;
-    background: linear-gradient(160deg, #0b0712 0%, #5a2ee0 100%);
-  }
-}
-html.dark .project-card.featured {
-  background-image: url('img/cover_sheets_dark.png');
-}
-html.dark .project-card.featured ~ .project-card.featured {
-  background-image: none;
-  background: linear-gradient(160deg, #0b0712 0%, #5a2ee0 100%);
+.project-card.project-card--cover-sheets {
+  background: url('img/cover_sheets_light.png') center / cover no-repeat;
 }
 .project-card.featured .project-thumb {
   background: transparent;
@@ -574,14 +489,6 @@ html.dark .project-card.featured ~ .project-card.featured {
 }
 .project-card:not(.featured) ~ .project-card:not(.featured) {
   background-image: url('img/cover_puzzle_light.png');
-}
-@media (prefers-color-scheme: dark) {
-  .project-card:not(.featured) ~ .project-card:not(.featured) {
-    background-image: url('img/cover_puzzle_dark.png');
-  }
-}
-html.dark .project-card:not(.featured) ~ .project-card:not(.featured) {
-  background-image: url('img/cover_puzzle_dark.png');
 }
 .project-card:not(.featured) .project-text {
   padding: 32px;
@@ -728,26 +635,6 @@ strong {
   background: linear-gradient(to bottom, transparent 0%, var(--color-white) 100%);
   pointer-events: none;
   z-index: 0;
-}
-@media (prefers-color-scheme: dark) {
-  .case-intro {
-    background-color: #1F1A28;
-  }
-  .case-intro::before {
-    filter: brightness(0) invert(1);
-  }
-  .case-hero .tag {
-    background: rgba(255, 255, 255, 0.08);
-  }
-}
-html.dark .case-intro {
-  background-color: #1F1A28;
-}
-html.dark .case-intro::before {
-  filter: brightness(0) invert(1);
-}
-html.dark .case-hero .tag {
-  background: rgba(255, 255, 255, 0.08);
 }
 .case-intro-inner {
   position: relative;

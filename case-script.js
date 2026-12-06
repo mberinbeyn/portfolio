@@ -16,7 +16,7 @@ document.addEventListener('DOMContentLoaded', function () {
 // === Sticky Island Header ===
 document.addEventListener('DOMContentLoaded', function () {
   const header = document.querySelector('.site-header');
-  if (header && !header.dataset.noScroll) {
+  if (header && header.dataset.noScroll === undefined) {
     window.addEventListener('scroll', () => {
       if (window.scrollY > 0) {
         header.classList.add('scrolled');

@@ -6,7 +6,6 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <link rel="stylesheet" href="styles.css">
-  <script>(function(){var s=localStorage.getItem('theme');var d=s?s==='dark':matchMedia('(prefers-color-scheme: dark)').matches;document.documentElement.classList.toggle('dark',d);})();</script>
 </head>
 <body>
 
@@ -42,22 +41,6 @@
             <defs><clipPath id="clip_grid_icon"><rect width="24" height="24" fill="white"/></clipPath></defs>
           </svg>
         </button>
-        <button class="icon-btn theme-toggle" aria-label="Toggle theme" data-tooltip="Toggle theme">
-          <svg class="theme-icon theme-icon-moon" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <path d="M20.985 12.486C20.8912 14.2221 20.2966 15.894 19.273 17.2994C18.2494 18.7048 16.8406 19.7837 15.217 20.4055C13.5933 21.0274 11.8243 21.1656 10.1237 20.8035C8.42318 20.4414 6.86392 19.5945 5.63442 18.3652C4.40493 17.1358 3.55785 15.5766 3.19558 13.8761C2.83331 12.1756 2.97136 10.4065 3.59304 8.78281C4.21472 7.15908 5.29342 5.75019 6.69874 4.72643C8.10406 3.70268 9.77583 3.1079 11.512 3.014C11.917 2.992 12.129 3.474 11.914 3.817C11.1949 4.96755 10.8869 6.32787 11.0405 7.67595C11.194 9.02403 11.7999 10.2803 12.7593 11.2397C13.7187 12.1991 14.9749 12.805 16.323 12.9585C17.6711 13.112 19.0314 12.8041 20.182 12.085C20.526 11.87 21.007 12.081 20.985 12.486Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-          </svg>
-          <svg class="theme-icon theme-icon-sun" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <circle cx="12" cy="12" r="4"/>
-            <path d="M12 2v2"/>
-            <path d="M12 20v2"/>
-            <path d="m4.93 4.93 1.41 1.41"/>
-            <path d="m17.66 17.66 1.41 1.41"/>
-            <path d="M2 12h2"/>
-            <path d="M20 12h2"/>
-            <path d="m6.34 17.66-1.41 1.41"/>
-            <path d="m19.07 4.93-1.41 1.41"/>
-          </svg>
-        </button>
       </div>
     </div>
   </header>
@@ -75,6 +58,31 @@
 
     <div class="projects">
       <div class="project-card featured">
+        <div class="project-text">
+          <p class="t-small">Yandex 360 · 2026</p>
+          <p class="t-h2">Designing Pivot Tables for&nbsp;Yandex Sheets</p>
+          <div class="tags">
+            <span class="tag">Product Discovery</span>
+            <span class="tag">Benchmarking</span>
+            <span class="tag">User Interview</span>
+            <span class="tag">UX/UI</span>
+            <span class="tag">Concept Design</span>
+            <span class="tag">Ownership</span>
+          </div>
+          <p class="t-body">Pivot tables are built by&nbsp;analysts and&nbsp;accountants carrying years of&nbsp;Excel habits. Through <strong>competitor analysis and&nbsp;prototype testing</strong>, I&nbsp;kept the&nbsp;familiar drag-and-drop model intact while making it&nbsp;legible for&nbsp;newcomers — zone highlighting raised correct answers by&nbsp;5% and&nbsp;made the&nbsp;scope.</p>
+          <a class="btn-case-study js-nda-modal" href="#" data-tooltip="This project is under NDA, drop me a line and we'll schedule a demo." data-tooltip-position="top">
+            <span class="btn-case-study-label">Schedule demo</span>
+            <span class="btn-case-study-icon">
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M5.83337 14.1663L14.1667 5.83301" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M5.83337 5.83301H14.1667V14.1663" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </span>
+          </a>
+        </div>
+        <div class="project-thumb project-thumb--pivot"></div>
+      </div>
+      <div class="project-card featured project-card--cover-sheets">
         <div class="project-text">
           <p class="t-small">Yandex 360 · 2025</p>
           <p class="t-h2">Saving Costs on&nbsp;Mobile Sheets Through Discovery</p>
@@ -126,8 +134,8 @@
               <div class="metric-desc">time-to-market</div>
             </div>
           </div>
-          <a class="btn-case-study" href="case-study-hrtech.html">
-            <span class="btn-case-study-label">View case study</span>
+          <a class="btn-case-study js-nda-modal" href="#" data-tooltip="This project is under NDA, drop me a line and we'll schedule a demo." data-tooltip-position="top">
+            <span class="btn-case-study-label">Schedule demo</span>
             <span class="btn-case-study-icon">
               <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
                 <path d="M5.83337 14.1663L14.1667 5.83301" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
