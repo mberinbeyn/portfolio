@@ -564,6 +564,13 @@ html, body, * {
 }
 .project-card .t-small { margin-bottom: 4px; color: var(--color-dark); }
 .project-card .t-h2 { margin-bottom: 16px; }
+/* Глиф → в PT Root UI сидит на 0.1em ниже оптического центра цифр
+   (центр цифр 6.3px над базовой линией, у стрелки 4.5px при 18px).
+   position/top сдвигает только отрисовку и не трогает высоту строки. */
+.glyph-arrow {
+  position: relative;
+  top: -0.1em;
+}
 .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 16px; }
 .tag {
   display: inline-block;
