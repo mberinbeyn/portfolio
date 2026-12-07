@@ -483,13 +483,10 @@ html, body, * {
 /* Фоны верхних карточек. Тон взят с градиента героя страницы кейса
    (мята #84f3db, бирюза #8ce7fb, лаванда #ced9f5), но осветлён
    до регистра базового градиента, чтобы тёмный текст оставался читаемым. */
-.project-card.project-card--cover-pivot {
-  background: url('img/cover_pivot.jpg') center / cover no-repeat;
+.project-card.project-card--cover-hrtech {
+  background: url('img/cover_hrtech_bg.jpg') center / cover no-repeat;
 }
 
-.project-card.project-card--cover-desktop {
-  background: url('img/cover_desktop.jpg') center / cover no-repeat;
-}
 .project-card.featured .project-thumb {
   background: transparent;
 }
@@ -536,14 +533,29 @@ html, body, * {
 }
 .project-card:not(.featured) {
   overflow: visible;
-  height: 512px;
+  /* та же высота, что у крупных карточек, — ряд читается как один блок */
+  height: 640px;
   background-color: var(--color-light);
-  background-image: url('img/cover_tt.png');
   background-size: cover;
   background-position: center;
 }
-.project-card:not(.featured) ~ .project-card:not(.featured) {
+
+/* Фоны привязаны к классам, а не к позиции: иначе вставка карточки
+   в начало ряда сдвигала бы обложки у всех следующих. */
+.project-card.project-card--cover-tt {
+  background-image: url('img/cover_tt.png');
+}
+
+.project-card.project-card--cover-puzzle {
   background-image: url('img/cover_puzzle_light.png');
+}
+
+.project-card.project-card--cover-pivot-small {
+  background-image: url('img/cover_pivot_card.jpg');
+}
+
+.project-card.project-card--cover-desktop-small {
+  background-image: url('img/cover_desktop_card.jpg');
 }
 .project-card:not(.featured) .project-text {
   padding: 32px;
@@ -801,7 +813,7 @@ strong {
   border-color: transparent;
 }
 .project-card.featured .tag {
-  background: var(--color-white);
+  background: rgba(255, 255, 255, 0.3);
   border-color: transparent;
 }
 .case-cover {
@@ -1131,6 +1143,11 @@ body:has(.case-cta) {
 
   .project-card.featured {
     flex-direction: column;
+    height: 512px;
+  }
+
+  /* на мобильной крупные ужимаются до 512 — малые держим вровень */
+  .project-card:not(.featured) {
     height: 512px;
   }
 
