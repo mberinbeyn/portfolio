@@ -483,8 +483,8 @@ html, body, * {
 /* Фоны верхних карточек. Тон взят с градиента героя страницы кейса
    (мята #84f3db, бирюза #8ce7fb, лаванда #ced9f5), но осветлён
    до регистра базового градиента, чтобы тёмный текст оставался читаемым. */
-.project-card.project-card--mint {
-  background: linear-gradient(135deg, #e2f4ea 0%, #b3e7cf 100%);
+.project-card.project-card--cover-pivot {
+  background: url('img/cover_pivot.jpg') center / cover no-repeat;
 }
 
 .project-card.project-card--cover-desktop {
