@@ -10,6 +10,39 @@
 }
 
 @font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url('fonts/inter-500-cyrillic-ext.woff2') format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url('fonts/inter-500-cyrillic.woff2') format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url('fonts/inter-500-latin-ext.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url('fonts/inter-500-latin.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
   font-family: 'PT Root UI VF';
   font-style: normal;
   font-weight: 300 700;
@@ -319,7 +352,18 @@ html, body, * {
   height: 40px;
   border-radius: 1000px;
   background: var(--color-lightest);
+  background-size: cover;
+  background-position: center;
   flex-shrink: 0;
+  /* временно, пока нет фотографий: инициалы вместо пустого кружка.
+     Появится background-image — он просто перекроет текст. */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-medium);
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: 0.02em;
 }
 .teammate-header .t-body {
   font-size: 16px;
@@ -434,6 +478,17 @@ html, body, * {
 }
 .project-card.project-card--cover-sheets {
   background: url('img/cover_sheets_light.png') center / cover no-repeat;
+}
+
+/* Фоны верхних карточек. Тон взят с градиента героя страницы кейса
+   (мята #84f3db, бирюза #8ce7fb, лаванда #ced9f5), но осветлён
+   до регистра базового градиента, чтобы тёмный текст оставался читаемым. */
+.project-card.project-card--mint {
+  background: linear-gradient(135deg, #e2f4ea 0%, #b3e7cf 100%);
+}
+
+.project-card.project-card--cover-desktop {
+  background: url('img/cover_desktop.jpg') center / cover no-repeat;
 }
 .project-card.featured .project-thumb {
   background: transparent;
@@ -584,6 +639,70 @@ html, body, * {
 strong {
   font-weight: 550;
 }
+/* ─── Contact Bar (по макету Figma) ─────────────────────────── */
+/* Глобальное правило `html, body, *` бьёт по каждому элементу напрямую
+   и тем самым обрывает наследование, поэтому шрифт и цвет задаём
+   и контейнеру, и всем потомкам. По макету Figma: Inter Medium 15px. */
+.contact-bar,
+.contact-bar * {
+  font-family: 'Inter', system-ui, -apple-system, Arial, sans-serif;
+  color: inherit;
+}
+
+.contact-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 24px 40px;
+  color: #151931;
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.contact-bar__clock {
+  margin: 0;
+  /* Моноширинные цифры, иначе строка дёргается каждую секунду.
+     Засечку у единицы давал PT Root UI: его табличная единица —
+     отдельный глиф. У Inter табличные и обычные цифры одинаковые. */
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: 'tnum' 1;
+}
+
+.contact-bar .contact-bar__zone {
+  color: #505672;
+}
+
+.contact-bar__links {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.contact-bar__link {
+  color: inherit;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.contact-bar__link:hover,
+.contact-bar__link:focus-visible {
+  color: #505672;
+}
+
+@media (max-width: 768px) {
+  .contact-bar {
+    padding: 20px 24px;
+    gap: 16px;
+  }
+
+  .contact-bar__links {
+    gap: 16px;
+  }
+}
+
 .footer {
   text-align: center;
   color: var(--color-dark);
@@ -675,11 +794,8 @@ strong {
   border-color: transparent;
 }
 .project-card.featured .tag {
-  background: rgba(255, 255, 255, 0.5);
-  border-color: rgba(255, 255, 255, 0.3);
-  backdrop-filter: blur(12px) saturate(180%);
-  -webkit-backdrop-filter: blur(12px) saturate(180%);
-  box-shadow: 5px 7px 12px 0 rgba(0, 0, 0, 0.07);
+  background: var(--color-white);
+  border-color: transparent;
 }
 .case-cover {
   width: 100%;

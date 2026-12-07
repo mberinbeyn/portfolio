@@ -1832,6 +1832,60 @@ body {
   letter-spacing: 0.14px;
 }
 
+/* ─── Contact Bar (по макету Figma) ─────────────────────────── */
+.contact-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 24px 40px;
+  color: var(--darkest);
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.contact-bar__clock {
+  margin: 0;
+  /* ширина фиксируется табличными цифрами, иначе строка дёргается
+     каждую секунду при смене знаков разной ширины */
+  font-variant-numeric: tabular-nums;
+}
+
+.contact-bar__zone {
+  color: var(--dark);
+}
+
+.contact-bar__links {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.contact-bar__link {
+  color: inherit;
+  /* глобального сброса для <a> в проекте нет — снимаем здесь */
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.contact-bar__link:hover,
+.contact-bar__link:focus-visible {
+  color: var(--dark);
+}
+
+@media (max-width: 768px) {
+  .contact-bar {
+    padding: 20px 24px;
+    gap: 16px;
+  }
+
+  .contact-bar__links {
+    gap: 16px;
+  }
+}
+
 /* ─── Password Modal ────────────────────────────────────────── */
 .pw-overlay {
   position: fixed;

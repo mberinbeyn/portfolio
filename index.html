@@ -45,11 +45,22 @@
     </div>
   </header>
 
+  <div class="contact-bar">
+    <p class="contact-bar__clock">
+      <span class="js-clock-time">--:--:--</span><span class="contact-bar__zone js-clock-zone"></span>
+    </p>
+    <nav class="contact-bar__links" aria-label="Contacts">
+      <a class="contact-bar__link" href="mailto:max.berinbeyn@gmail.com">Email</a>
+      <a class="contact-bar__link" href="https://www.linkedin.com/in/mberinbeyn/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      <a class="contact-bar__link" href="https://drive.google.com/file/d/1rtcpXj7ntgai8uFuyO9K3XmeWYovUH-C/view?usp=drive_link" target="_blank" rel="noopener noreferrer">Resume</a>
+    </nav>
+  </div>
+
   <div class="container">
    <div class="page">
 
     <div class="intro">
-      <div class="avatar" style="background-image: url('https://media.licdn.com/dms/image/v2/D4D03AQERcZIsmYtmuw/profile-displayphoto-scale_400_400/B4DZlHCnbEJgAg-/0/1757833493435?e=1792022400&v=beta&t=OmG1w1MoV_yTyveGhMJSOM4c4ghUjGektxpJ-fFDZ_k'); background-size: cover; background-position: center;"></div>
+      <div class="avatar" style="background-image: url('img/Main/me.jpg'); background-size: cover; background-position: center;"></div>
       <p class="t-body">Hello, I'm Maxim&nbsp;Berinbeyn</p>
       <p class="t-h1">Product Designer<br>you can count on</p>
       <p class="t-body">Over 7&nbsp;years, I've refined a design approach based on user feedback and strong teamwork. I'm skilled at balancing multiple priorities.</p>
@@ -57,11 +68,37 @@
     </div>
 
     <div class="projects">
-      <div class="project-card featured">
+      <div class="project-card featured project-card--cover-desktop">
+        <div class="project-text">
+          <p class="t-small">Yandex 360 · 2026</p>
+          <p class="t-h2">Launching the Desktop App for&nbsp;Yandex Documents</p>
+          <div class="tags">
+            <span class="tag">Tools</span>
+            <span class="tag">Product Discovery</span>
+            <span class="tag">UX/UI</span>
+            <span class="tag">Concept Design</span>
+            <span class="tag">Collaboration</span>
+            <span class="tag">Ownership</span>
+          </div>
+          <p class="t-body">A&nbsp;<strong>zero-to-one launch</strong>: a&nbsp;desktop application for&nbsp;Yandex&nbsp;Documents, built from&nbsp;scratch rather than wrapped around the&nbsp;web version. It&nbsp;brings the&nbsp;editors together in&nbsp;one place on&nbsp;the&nbsp;computer — a&nbsp;hub rather than a&nbsp;single app.</p>
+          <a class="btn-case-study js-nda-modal" href="#" data-tooltip="This project is under NDA, drop me a line and we'll schedule a demo." data-tooltip-position="top">
+            <span class="btn-case-study-label">Schedule demo</span>
+            <span class="btn-case-study-icon">
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M5.83337 14.1663L14.1667 5.83301" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M5.83337 5.83301H14.1667V14.1663" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </span>
+          </a>
+        </div>
+        <div class="project-thumb project-thumb--desktop"></div>
+      </div>
+      <div class="project-card featured project-card--mint">
         <div class="project-text">
           <p class="t-small">Yandex 360 · 2026</p>
           <p class="t-h2">Designing Pivot Tables for&nbsp;Yandex Sheets</p>
           <div class="tags">
+            <span class="tag">Tools</span>
             <span class="tag">Product Discovery</span>
             <span class="tag">Benchmarking</span>
             <span class="tag">User Interview</span>
@@ -87,6 +124,7 @@
           <p class="t-small">Yandex 360 · 2025</p>
           <p class="t-h2">Saving Costs on&nbsp;Mobile Sheets Through Discovery</p>
           <div class="tags">
+            <span class="tag">Tools</span>
             <span class="tag">Market Research</span>
             <span class="tag">AI Discovery</span>
             <span class="tag">Benchmarking</span>
@@ -112,6 +150,7 @@
           <p class="t-small">Yandex HR Tech · 2024</p>
           <p class="t-h2">Redesign of a Key Intranet Service for 30K+&nbsp;Employees</p>
           <div class="tags">
+            <span class="tag">HR&nbsp;Tech</span>
             <span class="tag">Product Discovery</span>
             <span class="tag">UX/UI</span>
             <span class="tag">User Interview</span>
@@ -186,7 +225,7 @@
     <div class="teammates-grid">
       <div class="teammate-card">
         <div class="teammate-header">
-          <div class="teammate-avatar" style="background-image: url('https://media.licdn.com/dms/image/v2/D4D03AQEzgWh_M9RMIw/profile-displayphoto-crop_800_800/B4DZ1sX4lUJ0AI-/0/1775639705939?e=1792022400&v=beta&t=3ZgfkolcfoyGyGnJxB8J_dvBcs9ca6hQUsoNY8wZck4'); background-size: cover; background-position: center;"></div>
+          <div class="teammate-avatar" role="img" aria-label="Evgeny Smolentsev" style="background-image: url('img/teammates/evgeny.jpg');"></div>
           <div class="teammate-info">
             <p class="t-body"><span class="teammate-name">Evgeny&nbsp;Smolentsev,</span> <span class="teammate-role"><span class="senior-full">Senior</span><span class="senior-short">Sr.</span> Product Manager at&nbsp;Zalando</span></p>
             <p class="t-body teammate-context">Worked together at&nbsp;Yandex 360&nbsp;B2B</p>
@@ -199,7 +238,7 @@
       </div>
       <div class="teammate-card">
         <div class="teammate-header">
-          <div class="teammate-avatar" style="background-image: url('https://media.licdn.com/dms/image/v2/D4D03AQE62H-U5yK4jw/profile-displayphoto-shrink_800_800/B4DZY6VBP4HsAg-/0/1744735311334?e=1792022400&v=beta&t=QWkuUZTzMAKZ-EZC8HSw76H1n6xKKgLT2fHqDX2QF3U'); background-size: cover; background-position: center;"></div>
+          <div class="teammate-avatar" role="img" aria-label="Serg Borisov" style="background-image: url('img/teammates/serg.jpg');"></div>
           <div class="teammate-info">
             <p class="t-body"><span class="teammate-name">Serg&nbsp;Borisov,</span> <span class="teammate-role">Head of Design at&nbsp;Veelzy</span></p>
             <p class="t-body teammate-context">Worked together at&nbsp;Yandex HR&nbsp;Tech</p>
@@ -212,7 +251,7 @@
       </div>
       <div class="teammate-card">
         <div class="teammate-header">
-          <div class="teammate-avatar" style="background-image: url('https://media.licdn.com/dms/image/v2/D4E03AQFQ8jcH6N1Gvg/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1672320653431?e=1792022400&v=beta&t=_4PWjLyHegEC7yR457w6lu120SjNEOPWWlz1l5hbg7Y'); background-size: cover; background-position: center;"></div>
+          <div class="teammate-avatar" role="img" aria-label="Alexey Yukhalov" style="background-image: url('img/teammates/alexey.jpg');"></div>
           <div class="teammate-info">
             <p class="t-body"><span class="teammate-name">Alexey&nbsp;Yukhalov,</span> <span class="teammate-role">Product Design Director at&nbsp;ParshipMeet Group</span></p>
             <p class="t-body teammate-context">Worked together at&nbsp;TalentTech</p>

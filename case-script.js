@@ -200,3 +200,41 @@ document.addEventListener('DOMContentLoaded', function () {
     setPos(viewer.getBoundingClientRect().left + viewer.offsetWidth / 2);
   });
 });
+
+// === Local Clock ===
+document.addEventListener('DOMContentLoaded', function () {
+  const time = document.querySelector('.js-clock-time');
+  const zone = document.querySelector('.js-clock-zone');
+  if (!time) return;
+
+  const TZ = 'Europe/Belgrade';
+
+  const timeFmt = new Intl.DateTimeFormat('en-GB', {
+    timeZone: TZ, hour: '2-digit', minute: '2-digit', second: '2-digit', hour12: false
+  });
+
+  function zoneLabel() {
+    // shortOffset даёт сразу "GMT+1"/"GMT+2" и сам учитывает летнее время
+    try {
+      const parts = new Intl.DateTimeFormat('en-US', {
+        timeZone: TZ, timeZoneName: 'shortOffset'
+      }).formatToParts(new Date());
+      const name = parts.find(function (p) { return p.type === 'timeZoneName'; });
+      if (name && name.value.indexOf('GMT') === 0) return ' · ' + name.value;
+    } catch (e) {}
+    // старые браузеры без shortOffset: считаем смещение сами
+    const now = new Date();
+    const utc = new Date(now.toLocaleString('en-US', { timeZone: 'UTC' }));
+    const local = new Date(now.toLocaleString('en-US', { timeZone: TZ }));
+    const hours = Math.round((local - utc) / 3600000);
+    return ' · GMT' + (hours < 0 ? '-' : '+') + Math.abs(hours);
+  }
+
+  function tick() {
+    time.textContent = timeFmt.format(new Date());
+    if (zone) zone.textContent = zoneLabel();
+  }
+
+  tick();
+  setInterval(tick, 1000);
+});
